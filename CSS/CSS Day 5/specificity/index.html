@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Specificity</title>
+  </head>
+  <!-- internal css rules -->
+  <style>
+    /* id selector */
+    #section-b {
+      color: pink;
+    }
+
+    /* class selector */
+    .batch-5 {
+      color: lightblue;
+    }
+
+    header span {
+      color: rgb(193, 153, 97);
+    }
+
+    span {
+      color: rgb(97, 180, 193);
+    }
+
+    /* element selector */
+    div {
+      color: red; /*0,0,0,1*/
+    }
+
+    .heading {
+      color: orange; /*0,0,1,0*/
+    }
+
+    #second_div h1 {
+      color: aqua; /*0,1,0,1*/
+    }
+
+    #second_div .heading {
+      color: bisque;
+    }
+  </style>
+  <body>
+    <header>
+      <div id="section-b" class="batch-5">
+        <span>Hello world</span>
+      </div>
+    </header>
+    <div id="second_div">
+      <h1 class="heading">This is Section B</h1>
+    </div>
+  </body>
+</html>

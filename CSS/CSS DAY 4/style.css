@@ -1,0 +1,59 @@
+/* div span
+{
+    color: red;
+    background-color: black;
+} */
+
+/* p
+{
+    background-color: black;
+    color: #fff;
+    margin: 10px;
+    padding: 20px;
+    text-align: center;
+} */
+
+h1
+{
+    text-transform: uppercase;
+    text-align: center;
+    padding: 20px;
+    background-color: black;
+    color: red;
+}
+p::before
+{
+    content: "Hello!!";
+    background-color: red;
+    color: black;
+}
+
+p::after
+{
+    content: "Thank You!!";
+    background-color: red;
+    color: black;
+}
+
+p::first-letter
+{
+    font-size: 30px;
+}
+
+p::first-line
+{
+
+    color: purple;
+}
+
+div
+{
+    background-color: black;
+}
+
+div:hover
+{
+    background-color: red;
+    transition: .8s;
+    text-transform: uppercase;
+}

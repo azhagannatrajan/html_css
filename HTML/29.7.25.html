@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form</title>
+  </head>
+  <body>
+    <form action="submit">
+            <h1>Form</h1>
+    <p>Displays a form with input field and button</p>
+    <label for="username">Username</label><br /><br />
+    <input id="username" type="text" placeholder="shadcn" /> <br />
+    <br />
+    <label for="password">Password</label><br /><br />
+    <input id="password" type="password" placeholder="password" />
+    <br />
+    <br />
+
+    <!-- Gender -->
+    <label for="gender1">Select Your Gender</label> <br />
+    <div>
+      <input id="male" type="radio" name="gender" value="male" />
+      <label for="male">Male</label> <br />
+      <input id="female" type="radio" name="gender" value="female" />
+      <label for="female">Female</label>
+    </div><br>
+
+    <!-- Breakfast Checkbox-->
+     <label for="food">Choose the option below:</label><br>
+    <div>
+      <input id="breakfast" type="checkbox" name="breakfast" />
+      <label for="breakfast">Breakfast</label>
+    </div>
+    <div>
+      <input id="Lunch" type="checkbox" name="Lunch" checked/>
+      <label for="Lunch">Lunch</label>
+    </div>
+    <div>
+      <input id="snacks" type="checkbox" name="snacks" disabled/>
+      <label for="snacks">snacks</label>
+    </div> <br>
+    <!-- Select your city -->
+     <label for="cityname">Select your City</label> <br><br>
+     <select id="cityname">
+        <option value="selectcity">--Select your City--</option>
+        <option value="Tuticorin">Tuticorin</option>
+        <option value="Tenkasi">Tenkasi</option>
+        <option value="Ramanathapuram">Ramanathapuram</option>
+        <option value="Namakkal">Namakkal</option>
+        <option value="Villupuram">Villupuram</option>
+     </select> <br> <br>
+
+     <!-- Date Picker -->
+      <label for="startingdate">Select your Starting Date</label> <br> <br> 
+      <input id="startingdate" type="date" min="2025-07-29" max="2025-08-29"> <br> <br>
+    <!-- Time Picker -->
+     <label for="startingtime">Select Your Time</label> <br> <br>
+    <input id="startingtime" type="time"> <br><br>
+    <!-- File upload from the local machine -->
+     <div>
+        <input id="profilephoto" type="file" accept="image/*">
+     </div> <br> <br>
+     <div>
+         <button type="submit">Submit</button>
+     </div>
+    </form>
+  </body>
+</html>

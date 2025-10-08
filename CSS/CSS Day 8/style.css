@@ -1,0 +1,30 @@
+header
+{
+    /* no need */
+}
+nav
+{
+    margin: auto;
+    width: 500px;
+    display: flex;
+    border: 1px solid #000;
+    color: #fff;
+    height: 120px;
+    justify-content: end;
+}
+.section-b-logo
+{
+    background-color: rgb(202, 63, 63);
+    flex-grow: 1;
+    flex-basis: 120px;
+}
+.menu-items
+{
+    background-color: rgb(88, 102, 252);
+   flex-grow: 1;
+}
+.actions
+{
+    background-color: rgb(98, 252, 3);
+    flex-grow: 1;
+}

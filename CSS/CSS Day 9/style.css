@@ -1,0 +1,30 @@
+.gameboard
+{
+    margin: auto;
+    padding: 20px;
+    width: 620px;
+    height: 620px;
+    background-color: aquamarine;
+    /* grid styling */
+    display: grid;
+    grid-template-columns: 200px 200px 200px;
+    grid-template-rows: 200px 200px 200px;
+    /* to bring the gap */
+    column-gap: 10px;
+    row-gap: 10px;
+    font-size: 20px;
+}
+
+.gameboard > div
+{
+    background-color: white;
+    width: 200px;
+    height: 200px;
+    /* border: 1px solid #000; */
+    font-size: 6em;
+    /* content to center */
+    /* step 1 */
+    display: grid;
+    /* step 2 */
+    place-items: center;
+}

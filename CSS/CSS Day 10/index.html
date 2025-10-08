@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS day 10</title>
+    <style>
+        .landing-page
+        {
+            /* parent */
+            margin: auto;
+            width: 1000px;
+            height: 600px;
+            border: 1px solid #000;
+            /* grid design */
+            display: grid;
+            grid-template-columns: repeat(4, 250px);
+            grid-template-rows: repeat(3, 200px);
+        }
+        .landing-page > div
+        {
+            border: 1px solid #000;
+            display: grid;
+            place-items: center;
+            font-size: 32px;
+        }
+        .header
+        {
+            background-color: orange;
+            grid-column-start: 1;
+            grid-column-end: span 4;
+            font-size: 32px;
+        }
+        .main
+        {
+            background-color: lightskyblue;
+            grid-column-start: 1;
+            grid-column-end: span 2;
+            font-size: 32px;
+        }
+        .footer
+        {
+            background-color: lightgreen;
+            grid-column-start: 1;
+            grid-column-end: span 4;
+            font-size: 32px;
+        }
+        .sidebar
+        {
+            background-color: red;
+            grid-column-start: 4;
+            font-size: 32px;
+        }
+        .empty
+        {
+            background-color: #fff;
+        }
+    </style>
+</head>
+<body>
+    <!-- 3 grids -->
+    <div class="landing-page">
+        <div class="header">Header</div>
+        <div class="main">main</div>
+        <div class="empty">Empty</div>
+        <div class="sidebar">sidebar</div>
+        <div class="footer">Footer</div>
+        
+    </div>
+</body>
+</html>

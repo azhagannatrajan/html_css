@@ -1,0 +1,15 @@
+.container
+{
+    margin: auto;
+    width: 900px;
+    height: 900px;
+    background-color: aquamarine;
+    display: grid;
+    grid-template-columns: repeat(3,250px);
+    column-gap: 10px;
+}
+
+.container > div
+{
+    background-color: white;
+}
